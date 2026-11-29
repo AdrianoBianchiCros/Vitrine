@@ -8,6 +8,11 @@ Página com os SaaS da Rossum: **https://app.rossum.com.br/saas/sistemas/**. Cad
 - **27/11/2026 — projeto próprio.** A vitrine saiu do repositório da Barbearia (pasta `vitrine/`) e virou este
   repositório, com publicação automática. Massagista passou a "Disponível" (`/saas/massagista/painel/`).
 
+- **29/11/2026 — marca Rossum.** Logo da Rossum (`img/logo-rossum.png`, o mesmo do portal Admin) e "Rossum
+  Tecnologia" no topo, ícone da aba (`img/favicon*`), título da página e rodapé ("© Rossum Tecnologia · CNPJ · rossum.com.br");
+  destaque turquesa do logo no lugar do dourado da ABianchi. Saiu a linha "[preencher endereço] · Contato" do rodapé
+  (volta quando endereço e e-mail estiverem definidos).
+
 ## Incluir ou ativar um sistema
 
 Editar a lista `SISTEMAS` no fim do `index.html`:

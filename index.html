@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sistemas | ABianchi Tech</title>
-  <meta name="description" content="Sistemas de gestão da ABianchi Tech para pequenos negócios.">
+  <title>Sistemas | Rossum Tecnologia</title>
+  <meta name="description" content="Sistemas de gestão da Rossum Tecnologia para pequenos negócios.">
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <meta name="robots" content="noindex">
   <style>
     /* Fonte servida por aqui mesmo (sem chamar o Google). */
@@ -23,8 +26,9 @@
       --borda: #2a2f3a;
       --texto: #eef0f4;
       --texto-suave: #9aa1ad;
-      --destaque: #c8a165;
-      --destaque-escuro: #a9844c;
+      /* Turquesa do logo da Rossum. */
+      --destaque: #3cd4e4;
+      --destaque-escuro: #1fa8bd;
       --raio: 16px;
     }
 
@@ -57,15 +61,14 @@
     }
 
     .marca {
-      display: grid;
-      place-items: center;
       width: 40px;
       height: 40px;
-      border-radius: 12px;
-      background: var(--destaque);
-      color: #15120c;
-      font-size: 0.95rem;
+      object-fit: contain;
+      flex-shrink: 0;
     }
+
+    .marca-textos { display: flex; flex-direction: column; line-height: 1.15; }
+    .marca-textos small { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--texto-suave); }
 
     main { flex: 1; padding-top: 56px; padding-bottom: 56px; }
 
@@ -189,8 +192,8 @@
 </head>
 <body>
   <header>
-    <span class="marca">AB</span>
-    <span>ABianchi Tech</span>
+    <img class="marca" src="img/logo-rossum.png" alt="" width="40" height="40">
+    <span class="marca-textos">Rossum<small>Tecnologia</small></span>
   </header>
 
   <main>
@@ -201,9 +204,8 @@
   </main>
 
   <footer>
-    <!-- Preencher razão social, endereço e contato quando definidos (os mesmos do .env: PLATAFORMA_*). -->
-    <p>© <span id="ano"></span> ABianchi Tech · CNPJ 54.942.870/0001-09</p>
-    <p>[preencher endereço] · Contato: [preencher e-mail]</p>
+    <!-- Endereço e e-mail de contato: acrescentar quando definidos (os mesmos do .env dos sistemas: PLATAFORMA_*). -->
+    <p>© <span id="ano"></span> Rossum Tecnologia · CNPJ 54.942.870/0001-09 · <a href="https://rossum.com.br">rossum.com.br</a></p>
     <p>
       <a href="/saas/barbearia/privacidade">Política de privacidade</a> ·
       <a href="/saas/barbearia/termos">Termos de uso</a>
